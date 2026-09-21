@@ -33,14 +33,13 @@ AI/ML Enthusiast • Computer Science Student • Builder
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,opencv,sklearn,sqlite,git,github,vscode,html,css,js,linux" />
+  <img src="https://skillicons.dev/icons?i=python,flask,opencv,sklearn,sqlite,git,github,vscode,linux" />
 </p>
 
 <p align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=flat-square)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-6C63FF?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-FF6F00?style=flat-square)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-8A2BE2?style=flat-square)
