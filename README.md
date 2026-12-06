@@ -162,7 +162,7 @@ Distributed CPU-only LLM inference across ordinary lab workstations.
 # 📄 Publications
 
 **Smart Attendance System Using Facial Recognition** — First Author
-IRJIET, Vol. 10, Issue 4, pp. 153–159, April 2026 · [Read the paper](https://irjiet.com/common_src/article_file/IRJIET1040221776228130.pdf)
+IRJIET, Vol. 10, Issue 4, pp. 153–159, April 2026 
 
 ---
 
