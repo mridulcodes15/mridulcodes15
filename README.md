@@ -15,9 +15,6 @@ AI/ML Engineer in the making • Full-Stack Builder • First-Author Published R
   <a href="mailto:mridulparadkar.work@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://irjiet.com/common_src/article_file/IRJIET1040221776228130.pdf">
-    <img src="https://img.shields.io/badge/Paper-IRJIET_2026-4B8BBE?style=for-the-badge&logo=readthedocs&logoColor=white" />
-  </a>
 </p>
 
 ---
