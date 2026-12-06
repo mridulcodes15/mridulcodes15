@@ -1,48 +1,61 @@
 <h1 align="center">Hi 👋, I'm Mridul Paradkar</h1>
 
 <h3 align="center">
-AI/ML Enthusiast • Computer Science Student • Builder
+AI/ML Engineer in the making • Full-Stack Builder • First-Author Published Researcher
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Building+AI+%26+Machine+Learning+Projects;Exploring+LLMs+%26+Computer+Vision;Working+with+AI+Agents+%26+Intelligent+Systems;Always+Learning.+Always+Building." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=650&lines=Building+AI+products+real+people+use;Voice-first+apps+in+Kannada%2C+Hindi+%26+English;LLM+agents+%2B+ML+risk+models;Distributed+LLM+inference+on+Ray;Ship+it.+Test+it.+Fix+what+users+find." />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mridul-paradkar-90260b3b5">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="mailto:mridulparadkar.work@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://irjiet.com/common_src/article_file/IRJIET1040221776228130.pdf">
+    <img src="https://img.shields.io/badge/Paper-IRJIET_2026-4B8BBE?style=for-the-badge&logo=readthedocs&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 👩‍💻 About Me
+## 👨‍💻 About Me
 
-* 🎓 Third-year Computer Science student specializing in **Artificial Intelligence & Machine Learning**
-* 🤖 Interested in **AI/ML, Computer Vision, Generative AI, LLMs and AI Agents**
-* 🔬 Worked as an **LLM Research Intern** at the AI & ML Research Division, SIGCE
-* ⚙️ Explored distributed CPU-based LLM inference using **Ray, Hugging Face Transformers, Linux and Kubernetes**
-* 🧠 Love building practical AI systems and participating in hackathons
-* 🚀 Currently focused on strengthening my AI/ML foundations and building stronger real-world projects
+- 🎓 Third-year **B.E. Computer Science (AI & ML)** student at SIGCE, Navi Mumbai (University of Mumbai, graduating 2028)
+- 🛠️ I build full-stack AI apps end to end: React/TypeScript frontends, FastAPI/Flask backends, LLM agents and ML models, tested and deployed
+- 🔬 **LLM Research Intern** at SIGCE's AI & ML Research Division, where I scaled CPU-only LLM inference to 12 nodes on Ray (8.1 → 99.8 tokens/sec)
+- 📄 **First-author paper** on facial-recognition attendance, published in IRJIET (Vol. 10, Issue 4, April 2026)
+- 🏆 **AgentShield** was shortlisted for the Demo Round of the **Razorpay AI Buildathon 2026**
+- 🌱 Currently sharpening DSA and building AI products that work for people outside the English-speaking internet
 
 ---
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,opencv,sklearn,sqlite,git,github,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=python,ts,react,vite,tailwind,html,css,fastapi,flask,sqlite,mysql,docker,linux,git,github,vscode,pytorch,sklearn,opencv&perline=10" />
 </p>
+
+**Languages:** Python · TypeScript · SQL · C
+
+**Backend & Web:** FastAPI · Flask · React 19 · Tailwind CSS · REST APIs · SQLAlchemy · Web Speech API · Streamlit
+
+**AI & ML:** PyTorch · scikit-learn · OpenCV · Hugging Face Transformers · Ray · LLM APIs (Groq, Anthropic) · IBM watsonx Orchestrate
+
+**Testing & DevOps:** pytest · Vitest · Locust · Docker · Render · Linux · Git/GitHub
 
 <p align="center">
 
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=flat-square)
 ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-6C63FF?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-FF6F00?style=flat-square)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-8A2BE2?style=flat-square)
+![Distributed Systems](https://img.shields.io/badge/Distributed%20Systems-028CF0?style=flat-square&logo=ray&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![IBM watsonx](https://img.shields.io/badge/IBM%20watsonx-052FAD?style=flat-square&logo=ibm&logoColor=white)
 
 </p>
 
@@ -50,49 +63,78 @@ AI/ML Enthusiast • Computer Science Student • Builder
 
 # 🚀 Featured Projects
 
-## 🧠 Smart Attendance System Using Facial Recognition
+## 🗣️ Kelasa Mitra — Voice-First Job & Skill-Gap Guide for Bengaluru Workers
 
-> An AI-powered attendance system that automates attendance using real-time facial recognition.
+> Workers speak or type **one sentence in Kannada, Hindi or English** and get ranked nearby jobs with pay, distance and reasons, plus the skills that would unlock more jobs. Built solo for **IBM Bobathon: Build for Bengaluru 2026**.
 
-**Tech:** Python • Flask • OpenCV • SQLite • Face Recognition
+**Tech:** React 19 • TypeScript • Tailwind CSS • FastAPI • SQLite (SQLAlchemy) • IBM watsonx Orchestrate • Docker • Render
 
 ### Highlights
 
-* Real-time face registration and recognition
-* Automated attendance recording
-* Role-based dashboards
-* Attendance reports and Excel export
-* Monthly attendance tracking
-* Alerts for attendance below 75%
+* Voice or text input in 3 languages, mapped to 41 skills
+* Skill-gap suggestions: up to 3 skills that unlock the most nearby jobs
+* **97% skill recall** (42 of 45 top-3 results) on a 15-input benchmark, **17.8 ms** median processing time
+* IBM watsonx Orchestrate agent behind a server-side proxy with timeout, fallback and rate limiting; every pay and distance figure comes from data, not the model
+* Privacy-first: no accounts, nothing stored server-side
+* **1,000+ automated tests** (pytest + Vitest)
+* Tested with real workers (a security guard, two waste collectors, a domestic worker); fixed the bugs they found
 
 <p>
-  <a href="https://github.com/mridulcodes15/smart-attendance-system-using-facial-recognition">
+  <a href="https://kelasa-mitra.onrender.com/">
+    <img src="https://img.shields.io/badge/Live_Demo-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+  </a>
+  <a href="https://github.com/mridulcodes15/Kelasa-mitra">
     <img src="https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github" />
   </a>
 </p>
 
 ---
 
-## 🛡️ AgentShield
+## 🛡️ AgentShield — Risk & Authorization Layer for AI-Agent Payments
 
-> An adaptive risk and authorization layer designed for AI-agent initiated payments.
+> When an AI agent tries to pay, AgentShield decides **ALLOW / STEP_UP / BLOCK** using an LLM that reads your spending rules in plain language and an ML model that scores the risk.
 
-**Tech:** Python • Scikit-learn • Groq API • Razorpay Test API • SQLite • Streamlit
+**Tech:** Python • scikit-learn • Groq API • Razorpay Test API • SQLite • Streamlit
 
 ### Highlights
 
-* AI-agent intent parsing
-* Adaptive authorization checks
-* Behavioral risk analysis
-* Persistent transaction history
-* Risk-aware payment decision pipeline
-* Razorpay Test Mode integration
+* Natural-language spending rules parsed by an LLM (Groq)
+* Logistic Regression risk model using spending deviation, transaction velocity and merchant familiarity
+* **97.8% precision** and **100% protective-intervention recall** on a held-out benchmark
+* Payments gated through Razorpay Test Mode, with persistent transaction history
 
 🏆 **Shortlisted for the Demo Round — Razorpay AI Buildathon 2026**
 
 <p>
+  <a href="https://agentshield-ai.streamlit.app">
+    <img src="https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
   <a href="https://github.com/mridulcodes15/AgentShield">
     <img src="https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+## 🧠 Smart Attendance System Using Facial Recognition
+
+> A web app that marks attendance with real-time face recognition. Published as a first-author paper.
+
+**Tech:** Python • Flask • OpenCV • SQLite
+
+### Highlights
+
+* **97.8% face detection** and **95.4% recognition accuracy** across 30 students
+* Role-based dashboards for admin, faculty and students
+* Timetable-aware subject mapping and anti-spoofing
+* Excel export, monthly tracking and alerts for attendance below 75%
+
+<p>
+  <a href="https://github.com/mridulcodes15/smart-attendance-system-using-facial-recognition">
+    <img src="https://img.shields.io/badge/View_Project-GitHub-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://irjiet.com/common_src/article_file/IRJIET1040221776228130.pdf">
+    <img src="https://img.shields.io/badge/Read_Paper-IRJIET-4B8BBE?style=for-the-badge&logo=readthedocs&logoColor=white" />
   </a>
 </p>
 
@@ -104,17 +146,23 @@ AI/ML Enthusiast • Computer Science Student • Builder
 
 ### AI & ML Research Division — Smt. Indira Gandhi College of Engineering
 
-**May 2026 – July 2026**
+**June 2026 – July 2026**
 
-Worked on distributed CPU-based Large Language Model inference across commodity systems.
+Distributed CPU-only LLM inference across ordinary lab workstations.
 
-* Built and tested multi-node inference using **Ray**
-* Worked with **Hugging Face Transformers**
-* Explored models including TinyLlama, GPT-2, Phi-2 and Qwen
-* Worked with Linux-based distributed environments
-* Explored Kubernetes-based system monitoring
-* Benchmarked inference latency, throughput and system performance
-* Served as **Vice Group Leader & Lead Documentation**
+* Scaled a Ray-based inference service from **2 to 12 TinyLlama worker nodes**, with round-robin routing and a prompt-splitting parallel mode
+* Raised throughput from **8.1 to 99.8 tokens/sec** (1 → 10 nodes) with a custom benchmarking harness and Locust load tests
+* Traced a parallel-efficiency drop (53.7% → 5.9%) to uneven generation lengths across sub-tasks
+* Debugged 6 cluster failures across 12 machines, including an autoscaler deadlock and subnet routing issues
+* Compared GPT-2, Phi-2, Qwen 0.5B and TinyLlama on output quality, latency and RAM
+* **Vice Group Leader & Lead Documentation** for a 7-member team
+
+---
+
+# 📄 Publications
+
+**Smart Attendance System Using Facial Recognition** — First Author
+IRJIET, Vol. 10, Issue 4, pp. 153–159, April 2026 · [Read the paper](https://irjiet.com/common_src/article_file/IRJIET1040221776228130.pdf)
 
 ---
 
@@ -122,15 +170,11 @@ Worked on distributed CPU-based Large Language Model inference across commodity 
 
 ### 🎪 College Ambassador — Techfest, IIT Bombay
 
-Supporting outreach and student engagement for **Techfest 2026–27**.
+Outreach and student engagement for **Techfest 2026–27**.
 
-### 🌌 Student Coordinator — Ad Astra
+### 🌌 Student Coordinator — Ad Astra, AI & ML Department Club, SIGCE
 
-AI & ML Department Club, SIGCE
-
-* Event coordination
-* Documentation
-* Department activities and student engagement
+Event coordination, documentation and department activities.
 
 ---
 
@@ -145,19 +189,17 @@ AI & ML Department Club, SIGCE
 ## 🌱 What I'm Exploring
 
 ```text
-Artificial Intelligence
-Machine Learning
+AI Agents & tool-using LLMs
+Speech & multilingual AI for Indian languages
+Efficient / on-device LLM inference
 Computer Vision
-Large Language Models
-Generative AI
-AI Agents
 DSA with Python
 ```
 
 ---
 
 <p align="center">
-  <b>Building intelligent systems, one project at a time. 🚀</b>
+  <b>Building AI that works for everyone, one project at a time. 🚀</b>
 </p>
 
 <p align="center">
